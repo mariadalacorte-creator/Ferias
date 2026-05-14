@@ -1,0 +1,22 @@
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 25px;
+  background-color: rgb(187, 125, 86);
+}
+
+.btn {
+  background-color: rgb(233, 180, 148);
+  border-radius: 7px;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: rgb(141, 91, 0);
+  transform: scale(1.05);
+}

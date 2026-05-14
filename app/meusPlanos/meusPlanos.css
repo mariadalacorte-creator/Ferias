@@ -1,0 +1,23 @@
+.cont {
+  background-color: rgb(244, 224, 214);
+  color: black;
+  min-height: 100vh;
+}
+
+.intro {
+  color: rgb(0, 0, 0);
+  padding: 30px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.img:hover {
+  transform: scale(1.1);
+}
